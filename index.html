@@ -1,0 +1,1345 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Amit Kumar Baxi - Principal Software Engineer at Oracle, specializing in Cloud Architecture, Kubernetes, DevOps, Java, Microservices and Infrastructure Automation.">
+
+    <meta name="keywords" content="Amit Baxi, Principal Software Engineer, Oracle, OCI, Kubernetes, Terraform, Java, DevOps, Cloud Architecture">
+
+    <meta name="author" content="Amit Kumar Baxi">
+
+    <title>Amit Kumar Baxi | Principal Software Engineer</title>
+
+    <style>
+        :root {
+            --background: #0b1120;
+            --surface: #111c30;
+            --accent: #2dd4bf;
+            --text: #e2e8f0;
+            --muted: #94a3b8;
+            --border: #263449;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.75;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: var(--white);
+        }
+
+        a:focus-visible,
+        button:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 5px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1150px;
+            margin: auto;
+        }
+
+        /* Navigation */
+
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: #0b1120f5;
+            border-bottom: 1px solid var(--border);
+            backdrop-filter: blur(12px);
+        }
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 18px 0;
+            gap: 20px;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: 800;
+            color: var(--accent);
+            letter-spacing: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--muted);
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        /* Hero Section */
+
+        .hero {
+            padding: 100px 0 75px;
+            background: radial-gradient(
+                ellipse at top right,
+                #123a46 0%,
+                var(--background) 65%
+            );
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 220px;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .eyebrow {
+            color: var(--accent);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-size: clamp(36px, 6vw, 64px);
+            line-height: 1.15;
+            color: var(--white);
+            margin-bottom: 16px;
+            letter-spacing: -2px;
+        }
+
+        .hero h2 {
+            font-size: clamp(20px, 3vw, 28px);
+            color: var(--accent);
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+
+        .hero-description {
+            max-width: 750px;
+            font-size: 17px;
+            color: var(--muted);
+        }
+
+        .location {
+            color: var(--muted);
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        .avatar {
+            width: 210px;
+            height: 210px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid var(--accent);
+            border-radius: 50%;
+            background: linear-gradient(135deg, #173b4a, #111c30);
+            font-size: 65px;
+            font-weight: 700;
+            color: var(--accent);
+            box-shadow: 0 0 60px #2dd4bf15;
+        }
+
+        .buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            border-radius: 7px;
+            font-size: 14px;
+            font-weight: 600;
+            border: 1px solid var(--accent);
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: #0b1120;
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--accent);
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            background: var(--white);
+            color: var(--background);
+        }
+
+        /* Career Statistics */
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            margin-top: 50px;
+        }
+
+        .stat-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 28px 18px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .stat-card h3 {
+            color: var(--accent);
+            font-size: 36px;
+            line-height: 1.3;
+            margin-bottom: 8px;
+        }
+
+        .stat-card p {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        /* Common Sections */
+
+        section {
+            padding: 65px 0;
+        }
+
+        .section-title {
+            font-size: 30px;
+            color: var(--white);
+            margin-bottom: 32px;
+        }
+
+        .section-title::after {
+            content: "";
+            display: block;
+            width: 50px;
+            height: 3px;
+            background: var(--accent);
+            margin-top: 12px;
+            border-radius: 3px;
+        }
+
+        .section-description {
+            color: var(--muted);
+            margin-bottom: 30px;
+        }
+
+        .panel {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        /* Skills */
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .skill-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 25px;
+            transition: 0.2s;
+        }
+
+        .skill-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-4px);
+        }
+
+        .skill-card h3 {
+            color: var(--accent);
+            font-size: 18px;
+            margin-bottom: 18px;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #1b293e;
+            border: 1px solid var(--border);
+            padding: 5px 11px;
+            border-radius: 5px;
+            font-size: 12px;
+            color: var(--text);
+        }
+
+        /* Professional Experience */
+
+        .timeline {
+            border-left: 2px solid var(--border);
+            margin-left: 8px;
+            padding-left: 30px;
+        }
+
+        .experience-card {
+            position: relative;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+        }
+
+        .experience-card::before {
+            content: "";
+            position: absolute;
+            left: -38px;
+            top: 30px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--accent);
+            box-shadow: 0 0 0 5px var(--background);
+        }
+
+        .experience-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .experience-card h3 {
+            color: var(--white);
+            font-size: 22px;
+        }
+
+        .company {
+            color: var(--accent);
+            font-size: 17px;
+            font-weight: 600;
+            margin: 5px 0;
+        }
+
+        .duration {
+            color: var(--muted);
+            font-size: 13px;
+            padding: 5px 12px;
+            background: #1b293e;
+            border-radius: 5px;
+        }
+
+        .project {
+            color: var(--muted);
+            font-size: 14px;
+            margin: 12px 0 20px;
+        }
+
+        .experience-card ul {
+            padding-left: 20px;
+        }
+
+        .experience-card li {
+            margin-bottom: 11px;
+        }
+
+        .experience-card li::marker {
+            color: var(--accent);
+        }
+
+        /* Achievements */
+
+        .achievement-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .achievement-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 25px;
+        }
+
+        .achievement-card h3 {
+            color: var(--accent);
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+
+        .achievement-card p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* Education and Certifications */
+
+        .credentials-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+
+        .credential-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 18px;
+        }
+
+        .credential-card h3 {
+            color: var(--white);
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+
+        .credential-card p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .credential-card .issuer {
+            color: var(--accent);
+            margin-bottom: 5px;
+        }
+
+        /* Contact */
+
+        .contact-panel {
+            text-align: center;
+            padding: 50px 25px;
+            border: 1px solid var(--border);
+            border-radius: 15px;
+            background: linear-gradient(135deg, #112a37, #111c30);
+        }
+
+        .contact-panel h2 {
+            font-size: 32px;
+            color: var(--white);
+            margin-bottom: 12px;
+        }
+
+        .contact-panel p {
+            color: var(--muted);
+        }
+
+        .contact-panel .buttons {
+            justify-content: center;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px 15px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        /* Responsive Design */
+
+        @media (max-width: 900px) {
+            .skills-grid,
+            .achievement-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .hero-content {
+                grid-template-columns: 1fr 160px;
+                gap: 25px;
+            }
+
+            .avatar {
+                width: 150px;
+                height: 150px;
+                font-size: 45px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .nav-container {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .nav-links {
+                justify-content: center;
+                gap: 12px;
+            }
+
+            .nav-links a {
+                font-size: 12px;
+            }
+
+            .hero {
+                padding: 45px 0;
+            }
+
+            .hero-content {
+                grid-template-columns: 1fr;
+            }
+
+            .avatar {
+                grid-row: 1;
+                width: 120px;
+                height: 120px;
+                font-size: 38px;
+            }
+
+            .skills-grid,
+            .achievement-grid,
+            .credentials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stat-card h3 {
+                font-size: 28px;
+            }
+
+            .experience-card,
+            .panel {
+                padding: 20px;
+            }
+
+            .timeline {
+                padding-left: 20px;
+            }
+
+            .experience-card::before {
+                left: -28px;
+            }
+
+            section {
+                padding: 40px 0;
+            }
+
+            html {
+                scroll-padding-top: 135px;
+            }
+        }
+
+        /* Print-friendly Resume */
+
+        @media print {
+            :root {
+                --background: #ffffff;
+                --surface: #ffffff;
+                --text: #222222;
+                --white: #111111;
+                --muted: #444444;
+                --accent: #12665f;
+                --border: #cccccc;
+            }
+
+            nav, .buttons, .avatar, footer {
+                display: none;
+            }
+
+            body {
+                font-size: 11pt;
+            }
+
+            .hero {
+                background: none;
+                padding: 15px 0;
+            }
+
+            .hero-content {
+                display: block;
+            }
+
+            section {
+                padding: 15px 0;
+            }
+
+            .tag, .duration, .contact-panel {
+                background: #ffffff;
+            }
+
+            .skill-card,
+            .credential-card,
+            .achievement-card,
+            .stat-card {
+                break-inside: avoid;
+            }
+
+            h2, h3 {
+                break-after: avoid;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            * {
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <nav aria-label="Main navigation">
+        <div class="container nav-container">
+            <a href="#home" class="logo">AB.</a>
+
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#credentials">Credentials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- Hero Section -->
+
+        <header class="hero" id="home">
+            <div class="container">
+
+                <div class="hero-content">
+                    <div>
+                        <p class="eyebrow">Cloud Engineering &amp; Technical Leadership</p>
+
+                        <h1>Amit Kumar Baxi</h1>
+
+                        <h2>Principal Software Engineer | Oracle</h2>
+
+                        <p class="hero-description">
+                            Engineering scalable, resilient and secure
+                            cloud-native platforms through distributed
+                            systems, Kubernetes, microservices,
+                            infrastructure automation and DevOps.
+                        </p>
+
+                        <p class="location">
+                            Noida, India
+                        </p>
+
+                        <div class="buttons">
+                            <a class="btn btn-primary" href="#experience">
+                                View Experience
+                            </a>
+
+                            <a class="btn btn-outline"
+                               href="https://www.linkedin.com/in/amitbaxi/"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                LinkedIn
+                            </a>
+
+                            <button class="btn btn-outline"
+                                    onclick="window.print()">
+                                Print / Save PDF
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="avatar" aria-hidden="true">
+                        AB
+                    </div>
+                </div>
+
+                <div class="stats">
+                    <div class="stat-card">
+                        <h3>15+</h3>
+                        <p>Years of Engineering Experience</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>36+</h3>
+                        <p>Global Cloud Regions</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>1,000+</h3>
+                        <p>Kubernetes Clusters at Service Scale</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>150</h3>
+                        <p>Engineer-Hours Saved Annually</p>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- About Me -->
+
+        <section id="about">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+
+                <div class="panel">
+                    <p>
+                        I am a Principal Software Engineer with over
+                        15 years of experience in designing, developing,
+                        deploying and managing large-scale, multi-tenant
+                        and highly available software platforms.
+                    </p>
+
+                    <br>
+
+                    <p>
+                        My expertise spans cloud-native architecture,
+                        Oracle Cloud Infrastructure (OCI), Kubernetes,
+                        Java microservices, infrastructure as code,
+                        CI/CD automation and production engineering.
+                        At Oracle, I have contributed to the cloud
+                        transformation of an enterprise content management
+                        platform operating across 36+ global regions
+                        and a fleet of over 1,000 Kubernetes clusters.
+                    </p>
+
+                    <br>
+
+                    <p>
+                        I am passionate about solving complex engineering
+                        challenges, improving operational efficiency,
+                        building reliable distributed systems and
+                        mentoring engineers. My professional focus is
+                        on delivering scalable, secure and maintainable
+                        technology solutions that create measurable
+                        business value.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills -->
+
+        <section id="skills">
+            <div class="container">
+                <h2 class="section-title">Technical Expertise</h2>
+
+                <p class="section-description">
+                    Technologies and engineering practices used
+                    throughout my professional career.
+                </p>
+
+                <div class="skills-grid">
+
+                    <article class="skill-card">
+                        <h3>Cloud &amp; Architecture</h3>
+                        <div class="tags">
+                            <span class="tag">Oracle Cloud Infrastructure</span>
+                            <span class="tag">OCI Compute</span>
+                            <span class="tag">OCI Networking</span>
+                            <span class="tag">Load Balancing</span>
+                            <span class="tag">Object Storage</span>
+                            <span class="tag">Multi-Tenant SaaS</span>
+                            <span class="tag">High Availability</span>
+                            <span class="tag">Disaster Recovery</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>Containers &amp; Orchestration</h3>
+                        <div class="tags">
+                            <span class="tag">Kubernetes</span>
+                            <span class="tag">Oracle Kubernetes Engine</span>
+                            <span class="tag">Docker</span>
+                            <span class="tag">Helm</span>
+                            <span class="tag">CRI-O</span>
+                            <span class="tag">Microservices</span>
+                            <span class="tag">Cluster Lifecycle Management</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>Programming &amp; Backend</h3>
+                        <div class="tags">
+                            <span class="tag">Java</span>
+                            <span class="tag">JDK 17</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">Spring Boot</span>
+                            <span class="tag">Dropwizard</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">Shell Scripting</span>
+                            <span class="tag">API Development</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>DevOps &amp; Automation</h3>
+                        <div class="tags">
+                            <span class="tag">Terraform</span>
+                            <span class="tag">Ansible</span>
+                            <span class="tag">Chef</span>
+                            <span class="tag">Jenkins</span>
+                            <span class="tag">TeamCity</span>
+                            <span class="tag">CI/CD</span>
+                            <span class="tag">Maven</span>
+                            <span class="tag">Ant</span>
+                            <span class="tag">Git</span>
+                            <span class="tag">Bitbucket</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>Observability &amp; Reliability</h3>
+                        <div class="tags">
+                            <span class="tag">Prometheus</span>
+                            <span class="tag">Grafana</span>
+                            <span class="tag">Alertmanager</span>
+                            <span class="tag">Node Exporter</span>
+                            <span class="tag">OCI Log Analytics</span>
+                            <span class="tag">Production Troubleshooting</span>
+                            <span class="tag">Linux Administration</span>
+                            <span class="tag">Wireshark</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>Databases &amp; Middleware</h3>
+                        <div class="tags">
+                            <span class="tag">Oracle Autonomous Database</span>
+                            <span class="tag">Oracle Base Database</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">WebLogic</span>
+                            <span class="tag">Tomcat</span>
+                            <span class="tag">Nginx</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>Networking &amp; Security</h3>
+                        <div class="tags">
+                            <span class="tag">Network Troubleshooting</span>
+                            <span class="tag">Rate Limiting</span>
+                            <span class="tag">IP Whitelisting</span>
+                            <span class="tag">Session Stickiness</span>
+                            <span class="tag">Vulnerability Remediation</span>
+                            <span class="tag">Secure Coding</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>Telecommunications</h3>
+                        <div class="tags">
+                            <span class="tag">SIP</span>
+                            <span class="tag">MSML</span>
+                            <span class="tag">Diameter</span>
+                            <span class="tag">RFC 5707</span>
+                            <span class="tag">Multimedia Conferencing</span>
+                            <span class="tag">Communication Servers</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>Engineering Leadership</h3>
+                        <div class="tags">
+                            <span class="tag">Technical Design</span>
+                            <span class="tag">Code Reviews</span>
+                            <span class="tag">Mentoring</span>
+                            <span class="tag">Root Cause Analysis</span>
+                            <span class="tag">Technical Documentation</span>
+                            <span class="tag">Runbooks</span>
+                            <span class="tag">Jira</span>
+                            <span class="tag">Confluence</span>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Professional Experience -->
+
+        <section id="experience">
+            <div class="container">
+                <h2 class="section-title">Professional Experience</h2>
+
+                <div class="timeline">
+
+                    <!-- Oracle -->
+
+                    <article class="experience-card">
+
+                        <div class="experience-header">
+                            <div>
+                                <h3>Principal Member of Technical Staff</h3>
+                                <p class="company">
+                                    Oracle India Private Limited
+                                </p>
+                            </div>
+
+                            <span class="duration">
+                                Dec 2015 - Present
+                            </span>
+                        </div>
+
+                        <p class="project">
+                            Oracle Content Management | Noida, India
+                        </p>
+
+                        <ul>
+                            <li>
+                                Led the transformation of an on-premises
+                                enterprise product into a scalable,
+                                multi-tenant SaaS platform leveraging
+                                Oracle Cloud Infrastructure.
+                            </li>
+
+                            <li>
+                                Contributed to engineering and operations
+                                of a cloud service spanning
+                                <strong>36+ global regions and 1,000+
+                                Kubernetes clusters.</strong>
+                            </li>
+
+                            <li>
+                                Designed and developed Java-based control
+                                plane microservices using Dropwizard,
+                                integrating with cloud storage, audit,
+                                search and identity services.
+                            </li>
+
+                            <li>
+                                Led the migration of control plane
+                                microservices to JDK 17, resolving
+                                runtime, build and dependency
+                                compatibility challenges.
+                            </li>
+
+                            <li>
+                                Designed and implemented new APIs
+                                and automated cloud region onboarding
+                                capabilities.
+                            </li>
+
+                            <li>
+                                Automated Kubernetes node pool upgrades,
+                                saving approximately
+                                <strong>150 engineer-hours annually.</strong>
+                            </li>
+
+                            <li>
+                                Maintained Kubernetes compatibility and
+                                reliability through Helm chart, Docker
+                                image and dependency upgrades.
+                            </li>
+
+                            <li>
+                                Developed infrastructure automation using
+                                Terraform, Python and Shell scripting
+                                for provisioning, patching, upgrades,
+                                restoration and health checks.
+                            </li>
+
+                            <li>
+                                Implemented traffic management capabilities
+                                including session stickiness, rate limiting
+                                and IP whitelisting.
+                            </li>
+
+                            <li>
+                                Contributed to high availability and
+                                disaster recovery implementations to
+                                strengthen service resilience.
+                            </li>
+
+                            <li>
+                                Enhanced CI/CD workflows through Jenkins
+                                pipelines for automated builds and
+                                sanity validation.
+                            </li>
+
+                            <li>
+                                Established monitoring and alerting using
+                                Prometheus, Node Exporter and Grafana.
+                            </li>
+
+                            <li>
+                                Strengthened security compliance through
+                                dependency management, vulnerability
+                                remediation and secure coding practices.
+                            </li>
+
+                            <li>
+                                Performed technical design reviews,
+                                code reviews and mentoring while
+                                collaborating with engineering and
+                                DevOps teams.
+                            </li>
+
+                            <li>
+                                Authored operational runbooks and standard
+                                operating procedures for production
+                                troubleshooting and routine maintenance.
+                            </li>
+                        </ul>
+                    </article>
+
+                    <!-- Agnity Senior Role -->
+
+                    <article class="experience-card">
+
+                        <div class="experience-header">
+                            <div>
+                                <h3>Senior Member of Technical Staff</h3>
+                                <p class="company">
+                                    Agnity India Technologies Private Limited
+                                </p>
+                            </div>
+
+                            <span class="duration">
+                                Apr 2013 - Dec 2015
+                            </span>
+                        </div>
+
+                        <p class="project">
+                            Aconyx Multimedia Conferencing &amp;
+                            Collaboration | Noida, India
+                        </p>
+
+                        <ul>
+                            <li>
+                                Designed and developed SIP-based
+                                multimedia conferencing applications
+                                using Media Server Markup Language (MSML).
+                            </li>
+
+                            <li>
+                                Developed conferencing APIs for
+                                participant management, mute/unmute,
+                                announcements and PIN collection.
+                            </li>
+
+                            <li>
+                                Authored functional specifications
+                                and design documents, reducing
+                                requirement churn by <strong>15%.</strong>
+                            </li>
+
+                            <li>
+                                Conducted over 100 code reviews,
+                                contributing to a
+                                <strong>20% reduction in post-release
+                                defects.</strong>
+                            </li>
+
+                            <li>
+                                Collaborated with quality assurance
+                                teams to improve test coverage and
+                                reduce critical production defects.
+                            </li>
+                        </ul>
+                    </article>
+
+                    <!-- Agnity Initial Role -->
+
+                    <article class="experience-card">
+
+                        <div class="experience-header">
+                            <div>
+                                <h3>Member of Technical Staff</h3>
+                                <p class="company">
+                                    Agnity India Technologies Private Limited
+                                </p>
+                            </div>
+
+                            <span class="duration">
+                                Aug 2011 - Apr 2013
+                            </span>
+                        </div>
+
+                        <p class="project">
+                            Aconyx Communication Application Server |
+                            Noida, India
+                        </p>
+
+                        <ul>
+                            <li>
+                                Designed and developed Java-based
+                                telecommunications software modules
+                                for enterprise communication platforms.
+                            </li>
+
+                            <li>
+                                Implemented asynchronous call statistics
+                                collection, reducing production
+                                troubleshooting time by
+                                <strong>10%.</strong>
+                            </li>
+
+                            <li>
+                                Implemented RFC 5707 support and
+                                reusable service components for
+                                multimedia conferencing applications.
+                            </li>
+
+                            <li>
+                                Contributed to instant messaging,
+                                address book and presence management
+                                capabilities.
+                            </li>
+
+                            <li>
+                                Developed resource adapters for
+                                Diameter credit-control applications.
+                            </li>
+
+                            <li>
+                                Improved system throughput and latency
+                                through performance testing and tuning.
+                            </li>
+
+                            <li>
+                                Supported customer deployments,
+                                product training and operational
+                                maintenance.
+                            </li>
+                        </ul>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Career Achievements -->
+
+        <section id="achievements">
+            <div class="container">
+                <h2 class="section-title">Career Highlights</h2>
+
+                <div class="achievement-grid">
+
+                    <article class="achievement-card">
+                        <h3>36+ Regions</h3>
+                        <p>
+                            Contributed to the engineering and operation
+                            of a globally distributed cloud platform.
+                        </p>
+                    </article>
+
+                    <article class="achievement-card">
+                        <h3>1,000+ Clusters</h3>
+                        <p>
+                            Kubernetes lifecycle management and
+                            infrastructure automation at enterprise scale.
+                        </p>
+                    </article>
+
+                    <article class="achievement-card">
+                        <h3>150 Hours / Year</h3>
+                        <p>
+                            Engineering effort saved through automated
+                            Kubernetes node pool upgrades.
+                        </p>
+                    </article>
+
+                    <article class="achievement-card">
+                        <h3>20% Reduction</h3>
+                        <p>
+                            Reduced post-release defects through
+                            structured code reviews and engineering
+                            quality practices.
+                        </p>
+                    </article>
+
+                    <article class="achievement-card">
+                        <h3>15% Reduction</h3>
+                        <p>
+                            Reduced requirement churn through improved
+                            functional specifications and technical designs.
+                        </p>
+                    </article>
+
+                    <article class="achievement-card">
+                        <h3>10% Improvement</h3>
+                        <p>
+                            Reduced production troubleshooting time
+                            through asynchronous call statistics collection.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Certifications -->
+
+        <section id="credentials">
+            <div class="container">
+
+                <div class="credentials-grid">
+
+                    <div>
+                        <h2 class="section-title">Education</h2>
+
+                        <article class="credential-card">
+                            <h3>Bachelor of Technology</h3>
+
+                            <p class="issuer">
+                                Information Technology
+                            </p>
+
+                            <p>
+                                Malaviya National Institute of Technology
+                                (MNIT), Jaipur
+                            </p>
+
+                            <p>2007 - 2011</p>
+
+                            <p>
+                                <strong>CGPA: 8.42 / 10</strong>
+                            </p>
+                        </article>
+                    </div>
+
+                    <div>
+                        <h2 class="section-title">Certifications</h2>
+
+                        <article class="credential-card">
+                            <h3>
+                                Oracle Cloud Infrastructure
+                                Foundations Associate
+                            </h3>
+
+                            <p class="issuer">Oracle</p>
+                            <p>2025</p>
+                        </article>
+
+                        <article class="credential-card">
+                            <h3>
+                                Oracle Cloud Infrastructure Certified
+                                Generative AI Professional
+                            </h3>
+
+                            <p class="issuer">Oracle</p>
+                            <p>2025</p>
+                        </article>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+
+        <section id="contact">
+            <div class="container">
+
+                <div class="contact-panel">
+                    <h2>Let's Connect</h2>
+
+                    <p>
+                        Interested in cloud architecture, distributed
+                        systems, infrastructure automation, engineering
+                        leadership and emerging technologies.
+                    </p>
+
+                    <p>
+                        Connect with me for professional networking
+                        and technical collaboration.
+                    </p>
+
+                    <div class="buttons">
+
+                        <a class="btn btn-primary"
+                           href="mailto:amitbaxi777@gmail.com">
+                            Email Me
+                        </a>
+
+                        <a class="btn btn-outline"
+                           href="https://www.linkedin.com/in/amitbaxi/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Connect on LinkedIn
+                        </a>
+
+                    </div>
+
+                    <p style="margin-top: 25px;">
+                        amitbaxi777@gmail.com | Noida, India
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+        <p>
+            &copy; <span id="year">2026</span> Amit Kumar Baxi.
+            All rights reserved.
+        </p>
+
+        <p>
+            Principal Software Engineer |
+            Cloud Engineering | DevOps | Microservices
+        </p>
+
+        <p>
+            Personal professional website.
+        </p>
+    </footer>
+
+    <script>
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+</html>
